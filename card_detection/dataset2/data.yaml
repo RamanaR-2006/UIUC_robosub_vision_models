@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 15
+names: ['ambulance', 'bin', 'blood', 'board', 'compass', 'fire', 'firetruck', 'gate', 'lifebuoy', 'red_pipe', 'search_rescue', 'sos', 'survey_repair', 'tools', 'white_pipe']
+
+roboflow:
+  workspace: mcgill-robotics-auv
+  project: 22-05-2026-mcgill-pooltest-mumrn
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mcgill-robotics-auv/22-05-2026-mcgill-pooltest-mumrn/dataset/1
